@@ -2,7 +2,15 @@
 
 面向电脑端浏览器的 V0.1.9 本地演示原型。设备、AI 事件、识别结果和统计均为模拟数据；摄像头未接入视频。项目不连接硬件、后端或模型服务。
 
-## 本地运行
+## 免安装打包压缩包（开箱即用）
+
+无需配置 Node.js 或编译环境，直接下载并解压即可运行：
+
+- **仓库内直达压缩包**：[`release/NoahVision-Windows-PC-UI-v0.1.9-Portable.zip`](./release/NoahVision-Windows-PC-UI-v0.1.9-Portable.zip)
+- **GitHub Releases 下载页**：https://github.com/MonkeyChenLun/SkillCompetition-AI-Glasses/releases/tag/v0.1.9
+- **运行方式**：完整解压 `.zip` 后，双击里面的 `NoahVision.exe` 即可直接弹出独立桌面端窗口（也可双击 `启动控制台（浏览器模式）.bat` 在默认浏览器中打开）。
+
+## 本地运行（源码开发模式）
 
 **最简单的方式（Windows）：** 安装 Node.js 22.12 或更高版本（https://nodejs.org ，选 LTS），然后双击项目根目录的 `启动项目.bat`。第一次运行会自动安装依赖（需要联网，约 1–3 分钟），之后会自动打开浏览器。使用过程中不要关闭弹出的命令行窗口。
 
