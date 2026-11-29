@@ -6,7 +6,7 @@
 | Application source | [React console](windows/src/) | [React companion](android/src/) and [native Android project](android/android/) |
 | Runtime images | [Icons and branding](windows/public/) | [Web illustrations](android/public/) and [native app resources](android/android/app/src/main/res/) |
 | UI screenshots | [Console screenshots](windows/media/screenshots/) | [Phone screenshots](android/media/screenshots/) |
-| Demo | [Console videos](windows/media/demos/) | [Download the debug APK](android/downloads/AI-Glasses-Android-User-debug.apk) |
+| Demo / Package | [Download portable PC zip](windows/release/NoahVision-Windows-PC-UI-v0.1.9-Portable.zip) · [Console videos](windows/media/demos/) | [Download the debug APK](android/downloads/AI-Glasses-Android-User-debug.apk) |
 
 The Windows console runs in a desktop browser. Both apps use demo data. From either platform directory, run `npm ci` followed by `npm run dev`. The Windows launcher is [start-windows.bat](windows/start-windows.bat).
 
